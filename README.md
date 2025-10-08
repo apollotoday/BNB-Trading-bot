@@ -1,4 +1,4 @@
-## FourMeme Trading Toolkit (BNB Chain)
+## BNB Trading bot (FourMeme Trading Toolkit )
 
 A modular, CLI-driven trading toolkit tailored for the Four.meme ecosystem on BNB Chain. It includes specialized modules for sniping new launches, mirroring wallets, batching routes, and simulating/measuring volume — all powered directly on-chain with no third‑party market data services.
 
@@ -75,7 +75,7 @@ Tip: All commands accept standard Node/CLI flags and module‑specific options (
 - For copy‑trading, set both per‑trade caps and a daily max exposure.
 
 ## Support
-- Telegram: `t.me/@lorine93s`
+- Telegram: `t.me/@nightstormlord`
 
 ## Security best practices
 - Never commit secrets or private keys.
